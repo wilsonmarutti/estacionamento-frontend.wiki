@@ -25,7 +25,7 @@ Utilizando board modelo Kanban com scrum trabalhando com sprints com prazos defi
 # Requisitos
 ## Requisitos funcionais 
 * Registro de Entrada:
-** O sistema deve permitir que os clientes solicitem a entrada no estacionamento.
+- O sistema deve permitir que os clientes solicitem a entrada no estacionamento.
 ** O sistema deve registrar a hora e a data da entrada.
 * Atribuição de Vaga:
 ** O sistema deve verificar a disponibilidade de vagas.
