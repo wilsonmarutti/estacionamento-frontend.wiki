@@ -7,13 +7,13 @@ Fazendo tudo isso utilizando as ferramentas como **Angular 16** para o _Frontend
 * Quem é o cliente?
    * Cliente são proprietários de pequenos estacionamentos rotativos.
 * Quais os problemas ou oportunidades temos para resolver?
-** Oportunidade de automatizar entrada e saída dos veículos mantendo o controle por cor e placa dos veículos juntamente com o tempo de permanência no local.
+   * Oportunidade de automatizar entrada e saída dos veículos mantendo o controle por cor e placa dos veículos juntamente com o tempo de permanência no local.
 * Qual o benefício claro que o cliente pode ter?
-** Agilidade e consistência nas informações do seu estabelecimento.
+   * Agilidade e consistência nas informações do seu estabelecimento.
 * Qual a necessidade e desejo do cliente?
-** Automatizar as tarefas diárias para como o preenchimento de canhoto do estacionamento, calcular valores para cobranças de seus clientes.
+   * Automatizar as tarefas diárias para como o preenchimento de canhoto do estacionamento, calcular valores para cobranças de seus clientes.
 * Como será a experiência do cliente neste novo serviço ?
-** Será uma experiência simples, onde todas as informações referentes as vagas para o cliente final e a gestão para o proprietário serão apresentadas de forma simples e clara.
+   * Será uma experiência simples, onde todas as informações referentes as vagas para o cliente final e a gestão para o proprietário serão apresentadas de forma simples e clara.
 
 # Metodologia 
 Utilizando board modelo Kanban com scrum trabalhando com sprints com prazos definidos entre duas a três semanas conforme demandas do a serem trabalhadas.
@@ -25,12 +25,12 @@ Utilizando board modelo Kanban com scrum trabalhando com sprints com prazos defi
 # Requisitos
 ## Requisitos funcionais 
 * Registro de Entrada:
-- O sistema deve permitir que os clientes solicitem a entrada no estacionamento.
-** O sistema deve registrar a hora e a data da entrada.
+   *  O sistema deve permitir que os clientes solicitem a entrada no estacionamento.
+   *  O sistema deve registrar a hora e a data da entrada.
 * Atribuição de Vaga:
-** O sistema deve verificar a disponibilidade de vagas.
-** O sistema deve atribuir uma vaga disponível ao cliente.
-** O número da vaga deve ser exibido ao cliente.
+   * O sistema deve verificar a disponibilidade de vagas.
+   * O sistema deve atribuir uma vaga disponível ao cliente.
+   * O número da vaga deve ser exibido ao cliente.
 * Cálculo de Tarifa:
 ** O sistema deve calcular a tarifa com base na data e hora de entrada.
 ** As tarifas devem ser diferenciadas para dias de semana e fins de semana.
