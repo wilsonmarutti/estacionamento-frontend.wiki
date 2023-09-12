@@ -32,37 +32,37 @@ Utilizando board modelo Kanban com scrum trabalhando com sprints com prazos defi
    * O sistema deve atribuir uma vaga disponível ao cliente.
    * O número da vaga deve ser exibido ao cliente.
 * Cálculo de Tarifa:
-** O sistema deve calcular a tarifa com base na data e hora de entrada.
-** As tarifas devem ser diferenciadas para dias de semana e fins de semana.
+   * O sistema deve calcular a tarifa com base na data e hora de entrada.
+   * As tarifas devem ser diferenciadas para dias de semana e fins de semana.
 * Pagamento:
-** O sistema deve permitir que os clientes efetuem o pagamento das tarifas.
-** O sistema deve gerar um código QRcode que inclui informações da placa e horário de entrada.
+   * O sistema deve permitir que os clientes efetuem o pagamento das tarifas.
+   * O sistema deve gerar um código QRcode que inclui informações da placa e horário de entrada.
 * Registro de Saída:
-** O sistema deve permitir que os clientes notifiquem a saída.
-** O sistema deve registrar a hora e a data de saída.
-** O sistema deve liberar a vaga ocupada.
+   * O sistema deve permitir que os clientes notifiquem a saída.
+   * O sistema deve registrar a hora e a data de saída.
+   * O sistema deve liberar a vaga ocupada.
 * Monitoramento de Vagas:
-** O sistema deve fornecer ao administrador informações em tempo real sobre a quantidade de carros estacionados.
+   * O sistema deve fornecer ao administrador informações em tempo real sobre a quantidade de carros estacionados.
 * Configuração de Tarifas:
-** O administrador deve ter a capacidade de configurar as tarifas para dias da semana e fins de semana.
+   * O administrador deve ter a capacidade de configurar as tarifas para dias da semana e fins de semana.
 
 ## Requisitos não funcionais 
 * Segurança de Dados:
-** O sistema deve garantir a segurança e a privacidade dos dados dos clientes, incluindo informações da placa do veículo.
+   * O sistema deve garantir a segurança e a privacidade dos dados dos clientes, incluindo informações da placa do veículo.
 * Desempenho:
-** O sistema deve ser capaz de lidar com um grande número de solicitações de entrada e saída de veículos.
-** As consultas ao banco de dados devem ser eficientes e rápidas.
+   * O sistema deve ser capaz de lidar com um grande número de solicitações de entrada e saída de veículos.
+   * As consultas ao banco de dados devem ser eficientes e rápidas.
 * Disponibilidade:
-** O sistema deve estar disponível 24 horas por dia, 7 dias por semana.
+   * O sistema deve estar disponível 24 horas por dia, 7 dias por semana.
 Integração de Pagamento:
-** O sistema deve integrar-se a sistemas de pagamento para processar transações financeiras com segurança.
+   * O sistema deve integrar-se a sistemas de pagamento para processar transações financeiras com segurança.
 * Usabilidade:
-** A interface do sistema deve ser amigável e intuitiva para clientes e administradores.
-** O sistema deve ser de fácil acesso e utilização.
+   * A interface do sistema deve ser amigável e intuitiva para clientes e administradores.
+   * O sistema deve ser de fácil acesso e utilização.
 * Implantação na Nuvem:
-** O sistema deve ser implantado em um ambiente de nuvem para garantir escalabilidade e acessibilidade.
+   * O sistema deve ser implantado em um ambiente de nuvem para garantir escalabilidade e acessibilidade.
 * Códigos QRcode:
-** O sistema deve gerar códigos QRcode para facilitar o pagamento e a validação da saída dos veículos.
+   * O sistema deve gerar códigos QRcode para facilitar o pagamento e a validação da saída dos veículos.
 
 # Diagrama de classe 
 ![image](https://github.com/wilsonmarutti/estacionamento-frontend/assets/45435418/eed0404d-8bf2-4dc3-8afb-cf5b939530ad)
@@ -70,24 +70,24 @@ Integração de Pagamento:
 # Pacotes do Feature Driven Development (FDD)
 
 * Como você organizou os requisitos do projeto?
-** Foi organizado de forma a seguir um passo a passo logico, onde cada tarefa teria uma continuidade e avanço no projeto. Fazendo com que cada feature se iniciasse e concluísse em um único círculo. 
+   * Foi organizado de forma a seguir um passo a passo logico, onde cada tarefa teria uma continuidade e avanço no projeto. Fazendo com que cada feature se iniciasse e concluísse em um único círculo. 
 
 * Quais foram os requisitos em cada um dos pacotes que você organizou no Jira 
-** Foi organizado da forma em que cada pacote entregue o valor ao cliente. No caso cada pacote é completo e independente
+   * Foi organizado da forma em que cada pacote entregue o valor ao cliente. No caso cada pacote é completo e independente
 
 
 # Tecnologias aplicadas
 * Linguagens 
-** C#
-** Angular 16
-** Python
+   * C#
+   * Angular 16
+   * Python
 
 * Ferramentas 
-** Jira
-** GitHub
-** Vercel
-** AWS
+   * Jira
+   * GitHub
+   * Vercel
+   * AWS
 
 * Banco de dados
-** MySql
+   * MySql
 
