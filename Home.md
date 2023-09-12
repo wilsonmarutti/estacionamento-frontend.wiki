@@ -5,7 +5,7 @@ Fazendo tudo isso utilizando as ferramentas como **Angular 16** para o _Frontend
 
 # Projeto.
 * Quem é o cliente?
-   Cliente são proprietários de pequenos estacionamentos rotativos.
+   * Cliente são proprietários de pequenos estacionamentos rotativos.
 * Quais os problemas ou oportunidades temos para resolver?
 ** Oportunidade de automatizar entrada e saída dos veículos mantendo o controle por cor e placa dos veículos juntamente com o tempo de permanência no local.
 * Qual o benefício claro que o cliente pode ter?
