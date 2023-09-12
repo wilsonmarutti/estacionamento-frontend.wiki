@@ -20,7 +20,7 @@ Utilizando board modelo Kanban com scrum trabalhando com sprints com prazos defi
 ![image](https://github.com/wilsonmarutti/estacionamento-frontend/assets/45435418/5303f238-5599-40ab-9516-5da36c9af581)
 
 # Caso de Uso
-![image](https://github.com/wilsonmarutti/estacionamento-frontend/assets/45435418/9aa2aae9-8d00-48fc-ae67-d43e84e2a9f8)
+![Diagrama de caso de uso estacionamento drawio (3)](https://github.com/wilsonmarutti/estacionamento-frontend/assets/45435418/ad440b80-66c2-4baf-bb10-7f63d9cb97ef)
 
 # Requisitos
 ## Requisitos funcionais 
