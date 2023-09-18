@@ -1,7 +1,7 @@
 # Objetivo do Projeto
 
 Principal objeto é automatizar os processos de estacionamento, no nosso caso o preenchimento do canhoto e transforma-lo em ticket com vaga já selecionada pelo sistema, além disso, capturar informações como cor e placa do veículo que deseja entrar no estacionamento. 
-Fazendo tudo isso utilizando as ferramentas como **Angular 16** para o _Frontend _ e **C#** para _Backend_, com Python vamos fazer a captura das informações dos veículos através da câmera. 
+Fazendo tudo isso utilizando as ferramentas como **Angular 16** para o _Frontend_ e **C#** para _Backend_, com Python vamos fazer a captura das informações dos veículos através da câmera. 
 
 # Projeto.
 * Quem é o cliente?
