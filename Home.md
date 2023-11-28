@@ -78,16 +78,15 @@ Integração de Pagamento:
 
 # Tecnologias aplicadas
 * Linguagens 
-   * C#
+   * Node.Js
    * Angular 16
-   * Python
 
 * Ferramentas 
    * Jira
    * GitHub
    * Vercel
-   * AWS
+   * Azure
 
 * Banco de dados
-   * MySql
+   * MongoDb
 
