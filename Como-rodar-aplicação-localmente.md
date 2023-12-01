@@ -4,8 +4,8 @@
 # Primeiros Passo
 
  * **Clone o projeto**
-   * Clique no botão verde no canto superior direto escrito **clone** (imagem 1);
-   * Escolha a opção HTTPS e copie no botão ao lado do link (imagem 2)
+   * Clique no botão verde no canto superior direto escrito **clone**
+   * Escolha a opção HTTPS e copie no botão ao lado do link
 
  * **Executar o clone no local**
    * Para isso escolha um diretório onde queria deixar o projeto por exemplo na imagem abaixo estamos clonando o projeto em `C:\Dev`
