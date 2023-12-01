@@ -64,6 +64,16 @@ Integração de Pagamento:
 * Códigos QRcode:
    * O sistema deve gerar códigos QRcode para facilitar o pagamento e a validação da saída dos veículos.
 
+# Coberturas de teste e Sonar
+* fizemos testes unitários no projeto para garantir a usabilidade e integridade do que foi feito desenvolvido, 
+![image](https://github.com/wilsonmarutti/estacionamento-frontend/assets/45435418/0dae4e9e-c38a-4860-b8db-aef389a08217)
+* Métricas do sonar 
+  * Métricas frontend
+![image](https://github.com/wilsonmarutti/estacionamento-frontend/assets/45435418/2e77e981-c624-4567-94b5-c13edb7d21fa)
+  * Métricas Backend
+![image](https://github.com/wilsonmarutti/estacionamento-frontend/assets/45435418/b92777f1-b02a-4eba-a528-4ac0368da5b6)
+     * Considerações sobre métricas falhando: Identificamos que as falhas atuais estão associadas à abordagem implementada no CORS. Apesar disso, é importante destacar que esta foi a única solução que alcançou uma eficácia de 100% em nossos testes operacionais. Estamos comprometidos em revisar continuamente nossas práticas para otimizar a performance e a segurança do sistema.
+
 # Diagrama de classe 
 ![image](https://github.com/wilsonmarutti/estacionamento-frontend/assets/45435418/eed0404d-8bf2-4dc3-8afb-cf5b939530ad)
 
