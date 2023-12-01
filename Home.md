@@ -1,19 +1,19 @@
 # Objetivo do Projeto
-
-Principal objeto é automatizar os processos de estacionamento, no nosso caso o preenchimento do canhoto e transforma-lo em ticket com vaga já selecionada pelo sistema, além disso, capturar informações como cor e placa do veículo que deseja entrar no estacionamento. 
-Fazendo tudo isso utilizando as ferramentas como **Angular 16** para o _Frontend_ e **C#** para _Backend_, com Python vamos fazer a captura das informações dos veículos através da câmera. 
+O objetivo principal do projeto é aprimorar e automatizar integralmente o processo de estacionamento. Isso inclui a automatização do preenchimento dos canhotos de estacionamento, substituindo-os por tickets eletrônicos. Esses tickets não só registrarão a entrada do veículo, mas também selecionarão automaticamente uma vaga, otimizando o uso do espaço disponível. Além disso, o sistema capturará automaticamente informações cruciais do veículo, como a placa, no momento em que ele desejar entrar no estacionamento. Isso visa melhorar a eficiência, a segurança e a experiência do usuário no estacionamento.
 
 # Projeto.
-* Quem é o cliente?
-   * Cliente são proprietários de pequenos estacionamentos rotativos.
-* Quais os problemas ou oportunidades temos para resolver?
-   * Oportunidade de automatizar entrada e saída dos veículos mantendo o controle por cor e placa dos veículos juntamente com o tempo de permanência no local.
-* Qual o benefício claro que o cliente pode ter?
-   * Agilidade e consistência nas informações do seu estabelecimento.
-* Qual a necessidade e desejo do cliente?
-   * Automatizar as tarefas diárias para como o preenchimento de canhoto do estacionamento, calcular valores para cobranças de seus clientes.
-* Como será a experiência do cliente neste novo serviço ?
-   * Será uma experiência simples, onde todas as informações referentes as vagas para o cliente final e a gestão para o proprietário serão apresentadas de forma simples e clara.
+* Identificação do Cliente
+   * Nossos clientes são proprietários de pequenos estacionamentos rotativos, buscando soluções inovadoras para otimizar seus negócios.
+* Problemas e Oportunidades
+   * A principal oportunidade reside na automatização da entrada e saída de veículos, garantindo um controle eficiente baseado em características como cor e placa, além de monitorar o tempo de permanência de cada veículo. Isso abre caminho para melhor gestão e utilização do espaço.
+
+* Benefícios para o Cliente
+   * O cliente se beneficiará de uma maior agilidade e precisão nas informações relativas à gestão do estacionamento. Isso inclui detalhes sobre ocupação, tempo de permanência dos veículos e cobranças.
+
+* Necessidades e Desejos do Cliente
+   * Os proprietários desejam automatizar as tarefas cotidianas, como o preenchimento de canhotos e o cálculo de tarifas para cobrança dos clientes. A simplificação desses processos é uma necessidade fundamental para eles.
+* Experiência do Cliente com o Novo Serviço
+   * O serviço proporcionará uma experiência simplificada e intuitiva. Todas as informações necessárias, tanto para o cliente final quanto para o gestor do estacionamento, serão apresentadas de forma clara e acessível. Isso inclui a disponibilidade de vagas, informações de estacionamento e gerenciamento simplificado para o proprietário, garantindo uma experiência sem complicações e eficiente para ambas as partes.
 
 # Metodologia 
 Utilizando board modelo Kanban com scrum trabalhando com sprints com prazos definidos entre duas a três semanas conforme demandas do a serem trabalhadas.
