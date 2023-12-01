@@ -15,4 +15,7 @@
 
  * Na Ide de escolha, no terminal execute os seguintes comandos 
    * `npm i` para instalar todas as dependências do projeto.
-   * `npm start` para assim subir o projeto localmente. Por padrão ele irá executar na porta 4200, a partir disso você já tem acesso ao projeto todo do front-end, 
+   * `npm start` para assim subir o projeto localmente. Por padrão ele irá executar na porta 4200, a partir disso você já tem acesso ao projeto todo do front-end.
+
+# Considerações sobre o projeto. 
+* Como o esse repositório é somente da parte de *FRONTEND* esse passo a passo é apenas para este projeto, caso queria o ambiente completo segue link do projeto server [estacionamento-server](https://github.com/wilsonmarutti/estacionamento-server)
